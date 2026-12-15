@@ -1,4 +1,24 @@
 {
- "adm": [],
- "updated": 1797358923715
+ "adm": [
+  {
+   "n": "测试巡检A",
+   "on": 1,
+   "t": 1797358952451,
+   "p": {
+    "items": 0,
+    "disk": 0,
+    "applock": 0,
+    "users": 1,
+    "vip": 0,
+    "zombie": 0,
+    "site": 0,
+    "notice": 0,
+    "svc": 0,
+    "media": 0,
+    "pwd": 0,
+    "adm": 0
+   }
+  }
+ ],
+ "updated": 1797358953545
 }
