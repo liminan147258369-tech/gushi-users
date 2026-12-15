@@ -8,7 +8,7 @@
     "items": 1,
     "disk": 0,
     "applock": 0,
-    "users": 1,
+    "users": 0,
     "vip": 0,
     "zombie": 0,
     "site": 0,
@@ -20,5 +20,5 @@
    }
   }
  ],
- "updated": 1797364039643
+ "updated": 1797364041907
 }
