@@ -1,24 +1,4 @@
 {
- "adm": [
-  {
-   "n": "秋词",
-   "on": 0,
-   "t": 1797363785701,
-   "p": {
-    "items": 0,
-    "disk": 0,
-    "applock": 0,
-    "users": 1,
-    "vip": 0,
-    "zombie": 0,
-    "site": 0,
-    "notice": 0,
-    "svc": 0,
-    "media": 0,
-    "pwd": 0,
-    "adm": 0
-   }
-  }
- ],
- "updated": 1797400214307
+ "adm": [],
+ "updated": 1797400218475
 }
