@@ -8,17 +8,17 @@
     "items": 0,
     "disk": 0,
     "applock": 0,
-    "users": 1,
+    "users": 0,
     "vip": 0,
     "zombie": 0,
-    "site": 1,
-    "notice": 1,
+    "site": 0,
+    "notice": 0,
     "svc": 0,
     "media": 0,
-    "pwd": 1,
-    "adm": 1
+    "pwd": 0,
+    "adm": 0
    }
   }
  ],
- "updated": 1798051545347
+ "updated": 1798051546646
 }
