@@ -10,15 +10,15 @@
     "applock": 1,
     "users": 1,
     "vip": 0,
-    "zombie": 1,
+    "zombie": 0,
     "site": 1,
     "notice": 1,
     "svc": 1,
-    "media": 1,
-    "pwd": 1,
+    "media": 0,
+    "pwd": 0,
     "adm": 1
    }
   }
  ],
- "updated": 1798233306584
+ "updated": 1798233308149
 }
