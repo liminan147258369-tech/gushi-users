@@ -12,7 +12,7 @@
     "vip": 0,
     "zombie": 0,
     "site": 0,
-    "notice": 0,
+    "notice": 1,
     "svc": 0,
     "media": 0,
     "pwd": 0,
@@ -20,5 +20,5 @@
    }
   }
  ],
- "updated": 1798233312417
+ "updated": 1798233314091
 }
