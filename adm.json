@@ -9,8 +9,8 @@
     "disk": 1,
     "applock": 0,
     "users": 0,
-    "vip": 0,
-    "zombie": 0,
+    "vip": 1,
+    "zombie": 1,
     "site": 0,
     "notice": 0,
     "svc": 0,
@@ -20,5 +20,5 @@
    }
   }
  ],
- "updated": 1798233259643
+ "updated": 1798233261821
 }
